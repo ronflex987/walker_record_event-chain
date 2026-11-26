@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linker-tuple-codec-daemon"
+version = "1.0.0"
+description = "Inert GitHub build dependency for a PyPI research package"
+
+[tool.setuptools]
+py-modules = ["linker_tuple_codec_daemon"]
